@@ -1,5 +1,5 @@
 Как понизить версию прошивки (проверено на 6500 pro).
-За инструкцию спасибо i7Nik
+За инструкцию спасибо [i7Nik](https://github.com/i7Nik)
 
 Напишу гайд как делал сам:
 0. Качаем прошивку если у Вас BE6500 Pro - [miwifi_rd08_firmware_d7a0f_1.1.26.bin ](https://cdn.cnbj1.fds.api.mi-img.com/xiaoqiang/rom/rd08/miwifi_rd08_firmware_d7a0f_1.1.26.bin)и данную [тулзу](https://bigota.miwifi.com/xiaoqiang/tools/MIWIFIRepairTool.x86.zip)
